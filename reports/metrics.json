@@ -1,0 +1,41 @@
+{
+  "soh": {
+    "xgboost_rmse": 0.020576672418881583,
+    "xgboost_mae": 0.015734855337461863,
+    "baseline_linear_cycle_rmse": 0.03021845446342478,
+    "baseline_linear_cycle_mae": 0.023989622018031325,
+    "test_batteries": [
+      8,
+      9
+    ]
+  },
+  "soc": {
+    "mlp_mae": 0.006240337664540841,
+    "mlp_rmse": 0.008053908389035245,
+    "coulomb_counting_mae": 0.05648754595159278,
+    "coulomb_counting_rmse": 0.08121201476177282,
+    "test_batteries": [
+      8,
+      9
+    ]
+  },
+  "anomaly": {
+    "step_precision": 0.9371647509578545,
+    "step_recall": 0.7711223203026482,
+    "step_f1": 0.8460740228294708,
+    "event_recall": 1.0,
+    "n_fault_events_test": 68,
+    "false_alarm_cycle_rate": 0.04423748544819558,
+    "baseline_static_threshold_f1": 0.5191274106860575
+  },
+  "rul": {
+    "xgboost_mae_cycles": 29.204653413945977,
+    "xgboost_rmse_cycles": 39.39944948719225,
+    "baseline_slope_mae_cycles": 68.3416338406552,
+    "baseline_slope_rmse_cycles": 108.91559114143587,
+    "test_batteries": [
+      8,
+      9
+    ]
+  }
+}
